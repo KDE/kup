@@ -4,7 +4,7 @@
 # Przemyslaw Ka. <przemyslaw.karpeta@gmail.com>, 2017,2019.
 # Simon Persson <simon.persson@mykolab.com>, 2014.
 # Simon Persson <simon.persson@mykolab.com>, 2014-2015,2018.
-# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025, 2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# SPDX-FileCopyrightText: 2021-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
 #
 # Translators:
 msgid ""
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 02:45+0000\n"
-"PO-Revision-Date: 2026-03-21 06:57+0100\n"
+"PO-Revision-Date: 2026-11-28 11:42+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: daemon/backupjob.cpp:49
 #, kde-kuit-format
@@ -70,7 +70,7 @@ msgid ""
 "Backup destination could not be initialised. See log file for more details."
 msgstr ""
 "Inicjalizacja kopii w miejscu docelowym nie powiodła się. Aby uzyskać "
-"bardziej szczególowe informacje, przejrzyj plik dziennika."
+"bardziej szczegółowe informacje, przejrzyj plik dziennika."
 
 #: daemon/bupjob.cpp:101
 #, kde-format
@@ -96,7 +96,7 @@ msgid ""
 "for more details."
 msgstr ""
 "Nie udało się dokonać sprawdzenia spójności kopii. Kopie zapasowe mogą być "
-"uszkodzone! Aby uzyskać bardziej szczególowe informacje, przejrzyj plik "
+"uszkodzone! Aby uzyskać bardziej szczegółowe informacje, przejrzyj plik "
 "dziennika."
 
 #: daemon/bupjob.cpp:162 daemon/rsyncjob.cpp:51
@@ -122,7 +122,7 @@ msgstr "Zapisywanie kopii"
 msgctxt "@info notification"
 msgid "Failed to save backup. See log file for more details."
 msgstr ""
-"Nie udało się zapisać kopii. Aby uzyskać bardziej szczególowe informacje, "
+"Nie udało się zapisać kopii. Aby uzyskać bardziej szczegółowe informacje, "
 "przejrzyj plik dziennika."
 
 #: daemon/bupjob.cpp:239
@@ -154,7 +154,7 @@ msgid ""
 "details."
 msgstr ""
 "Naprawa kopii nie powiodła się. Kopie zapasowe mogą być uszkodzone! Aby "
-"uzyskać bardziej szczególowe informacje, przejrzyj plik dziennika."
+"uzyskać bardziej szczegółowe informacje, przejrzyj plik dziennika."
 
 #: daemon/buprepairjob.cpp:74
 #, kde-kuit-format
@@ -172,7 +172,7 @@ msgid ""
 "file for more details."
 msgstr ""
 "Naprawa kopii nie była potrzebna. Kopie zapasowe nie są uszkodzone. Aby "
-"uzyskać bardziej szczególowe informacje, przejrzyj plik dziennika."
+"uzyskać bardziej szczegółowe informacje, przejrzyj plik dziennika."
 
 #: daemon/buprepairjob.cpp:91
 #, kde-kuit-format
@@ -240,18 +240,14 @@ msgid "User Backups"
 msgstr "Kopie zapasowe użytkownika"
 
 #: daemon/main.cpp:30
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:shell Error message at startup"
-#| msgid ""
-#| "Kup is not enabled, enable it from the system settings module. You can do "
-#| "that by running <command>kcmshell5 kup</command>"
+#, kde-kuit-format
 msgctxt "@info:shell Error message at startup"
 msgid ""
 "Kup is not enabled, enable it from the system settings module. You can do "
 "that by running <command>kcmshell6 kup</command>"
 msgstr ""
 "Kup nie jest włączony, należy go włączyć z poziomu modułu ustawień "
-"systemowych. Można to zrobić uruchamiając polecenie <command>kcmshell5 kup</"
+"systemowych. Można to zrobić uruchamiając polecenie <command>kcmshell6 kup</"
 "command>"
 
 #: daemon/main.cpp:37
@@ -524,7 +520,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "added after folder name in some cases"
 msgid " (folder)"
-msgstr "(katalog)"
+msgstr " (katalog)"
 
 #: filedigger/mergedvfs.cpp:154
 #, kde-kuit-format
@@ -536,7 +532,7 @@ msgstr "(dowiązanie symboliczne)"
 #, kde-kuit-format
 msgctxt "added after file name in some cases"
 msgid " (file)"
-msgstr "(plik)"
+msgstr " (plik)"
 
 #: filedigger/restoredialog.cpp:112 kcm/backupplanwidget.cpp:457
 #, kde-kuit-format
@@ -859,13 +855,7 @@ msgid "Back to overview"
 msgstr "Wróć do przeglądu"
 
 #: kcm/backupplanwidget.cpp:524
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Back up multiple versions over time of the files in the source folders. "
-#| "This allows older versions of files or deleted files to be recovered.<nl/"
-#| "></nl/>The backup archive will grow in size over time, and can only be "
-#| "accessed using the recovery tools provided by this program."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Back up multiple versions over time of the files in the source folders. This "
@@ -875,9 +865,9 @@ msgid ""
 msgstr ""
 "Utwórz kopie zapasowe wielu wersji plików w katalogach źródłowych na "
 "przestrzeni czasu. Umożliwia to przywrócenie starszych wersji plików lub "
-"usuniętych plików.<nl/> </nl/> Archiwum kopii zapasowej będzie rosło z "
-"czasem i będzie można do niego się dostać jedynie poprzez narzędzia "
-"przywracające dostarczone przez ten program."
+"usuniętych plików.<nl/> <nl/> Archiwum kopii zapasowej będzie rosło z czasem "
+"i będzie można do niego się dostać jedynie poprzez narzędzia przywracające "
+"dostarczone przez ten program."
 
 #: kcm/backupplanwidget.cpp:536
 #, kde-kuit-format
@@ -916,7 +906,7 @@ msgid ""
 "Synchronized Backup (not available because <application>rsync</application> "
 "is not installed)"
 msgstr ""
-"Synchronizowana kopia zapasowa (nie dostępna ponieważ <application>rsync</"
+"Synchronizowana kopia zapasowa (niedostępna ponieważ <application>rsync</"
 "application> nie jest zainstalowany)"
 
 #: kcm/backupplanwidget.cpp:563
@@ -945,6 +935,9 @@ msgid ""
 "automatically excluded. You can configure this in the "
 "<interface><link>Advanced</link></interface> settings."
 msgstr ""
+"Niektóre pliki i katalogi (takie jak od pamięci podręcznej lub szyfrowane) "
+"są samoczynnie wykluczane. Możesz to zmienić w ustawieniach "
+"<interface><link>Rozszerzonych</link></interface>."
 
 #: kcm/backupplanwidget.cpp:619
 #, kde-kuit-format
@@ -1055,7 +1048,7 @@ msgstr "Ręczne wyzwalanie"
 #, kde-kuit-format
 msgctxt "@option:radio"
 msgid "Interval"
-msgstr "Interwał"
+msgstr "Okres"
 
 #: kcm/backupplanwidget.cpp:755
 #, kde-kuit-format
@@ -1239,26 +1232,22 @@ msgid "Select pattern file"
 msgstr "Wybierz plik wzorców"
 
 #: kcm/backupplanwidget.cpp:983
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Exclude Folder"
+#, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude caches"
-msgstr "Wyklucz Katalog"
+msgstr "Wyklucz pamięci podręczne"
 
 #: kcm/backupplanwidget.cpp:984
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Temporary data that can be recreated"
-msgstr ""
+msgstr "Dane tymczasowe, które można odtworzyć"
 
 #: kcm/backupplanwidget.cpp:993
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Exclude Folder"
+#, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude encrypted folders"
-msgstr "Wyklucz Katalog"
+msgstr "Wyklucz katalogi szyfrowane"
 
 #: kcm/backupplanwidget.cpp:994
 #, kde-kuit-format
@@ -1267,26 +1256,26 @@ msgid ""
 "Contents of unlocked encrypted folders, such as those created with Plasma "
 "Vault"
 msgstr ""
+"Zawartość odblokowanych katalogów szyfrowanych, takich jak te tworzone przez "
+"Sejfy Plazmy"
 
 #: kcm/backupplanwidget.cpp:1002
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Exclude Folder"
+#, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude trash"
-msgstr "Wyklucz Katalog"
+msgstr "Wyklucz kosz"
 
 #: kcm/backupplanwidget.cpp:1003
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Files in trash that have not been permanently deleted"
-msgstr ""
+msgstr "Pliki w koszu, które nie zostały trwale usunięte"
 
 #: kcm/backupplanwidget.cpp:1012
 #, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude app states"
-msgstr ""
+msgstr "Wyklucz stany aplikacji"
 
 #: kcm/backupplanwidget.cpp:1013
 #, kde-kuit-format
@@ -1294,12 +1283,14 @@ msgctxt "@info"
 msgid ""
 "App-specific state data, such as window position, history, and open files"
 msgstr ""
+"Dane stanu szczególne dla aplikacji, takie jak położenia okien, historia "
+"oraz otwarte pliki"
 
 #: kcm/backupplanwidget.cpp:1022
 #, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude containers and virtual machine images"
-msgstr ""
+msgstr "Wyklucz kontenery i obrazy maszyn wirtualnych"
 
 #: kcm/backupplanwidget.cpp:1023
 #, kde-kuit-format
@@ -1308,24 +1299,26 @@ msgid ""
 "Containers or virtual machine images, such as those created by GNOME Boxes, "
 "Docker, Podman, and Incus"
 msgstr ""
+"Kontenery i obrazy maszyn wirtualnych, takie jak te tworzone przez GNOME "
+"Boxes, Docker, Podman oraz Incus"
 
 #: kcm/backupplanwidget.cpp:1031
 #, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude snapshots"
-msgstr ""
+msgstr "Wyklucz migawki"
 
 #: kcm/backupplanwidget.cpp:1032
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Btrfs filesystem snapshots"
-msgstr ""
+msgstr "Migawki systemu plików Btrfs"
 
 #: kcm/backupplanwidget.cpp:1042
 #, kde-kuit-format
 msgctxt "@option:check"
 msgid "Exclude user-level Flatpaks"
-msgstr ""
+msgstr "Wyklucz Flatpaki na poziomie użytkownika"
 
 #: kcm/backupplanwidget.cpp:1043
 #, kde-kuit-format
@@ -1334,6 +1327,8 @@ msgid ""
 "Flatpak apps and runtimes that can be re-downloaded (will not prevent "
 "backing up settings and data for these apps)"
 msgstr ""
+"Aplikacje Flatpak oraz środowiska uruchomieniowe, które można pobrać "
+"ponownie (nie zapobiegną tworzeniu kopii zapasowych ich ustawień i danych)"
 
 #: kcm/backupplanwidget.cpp:1065
 #, kde-kuit-format
@@ -1453,6 +1448,9 @@ msgid ""
 "from the backup.<nl/>You can control this in the <interface>Advanced</"
 "interface> settings."
 msgstr ""
+"<filename>%1</filename><nl/>został <emphasis>samoczynnie wykluczony</"
+"emphasis> z kopii zapasowej.<nl/>Możesz to zmienić w ustawieniach "
+"<interface>Rozszerzonych</interface>."
 
 #: kcm/folderselectionmodel.cpp:109
 #, kde-kuit-format
@@ -1505,7 +1503,7 @@ msgstr "Ostrzeżenie"
 #, kde-kuit-format
 msgctxt "@info %1 is the name of the backup plan"
 msgid "%1 does not include any files!<nl/>This plan will not be activated."
-msgstr ""
+msgstr "%1 nie zawiera żadnych plików!<nl/>Ten plan nie zostanie wykonany."
 
 #: kcm/kupkcm.cpp:232
 #, kde-kuit-format
@@ -1575,11 +1573,10 @@ msgid "Configure Backup Plans…"
 msgstr "Ustawienia planów kopii zapasowych…"
 
 #: plasmoid/qml/main.qml:61
-#, fuzzy, kde-format
-#| msgid "No backup plans configured"
+#, kde-format
 msgctxt "status in tooltip"
 msgid "No plans configured"
-msgstr "Nie określono żadnego planu tworzenia kopii zapasowych"
+msgstr "Nie ustawiono żadnego planu"
 
 #: plasmoid/qml/main.qml:66
 #, kde-format
@@ -1594,43 +1591,36 @@ msgid "Backup destination not available"
 msgstr "Miejsce docelowe kopii zapasowej nie jest dostępne"
 
 #: plasmoid/qml/main.qml:74
-#, fuzzy, kde-format
-#| msgid "Status of backup plans"
+#, kde-format
 msgctxt "status in tooltip"
 msgid "Open to set up backup plans"
-msgstr "Status planów tworzenia kopii zapasowych"
+msgstr "Otwórz aby ustawić plany kopii zapasowych"
 
 #: plasmoid/qml/PlanItem.qml:38
-#, fuzzy, kde-format
-#| msgctxt "%1 is fancy formatted date"
-#| msgid "Last saved: %1"
+#, kde-format
 msgctxt "%1 is formatted relative date"
 msgid "Last saved: %1"
 msgstr "Ostatnio zapisano: %1"
 
 #: plasmoid/qml/PlanItem.qml:49
-#, fuzzy, kde-format
-#| msgid "Show files"
+#, kde-format
 msgid "Show Files"
-msgstr "Wyświetl pliki"
+msgstr "Pokaż pliki"
 
 #: plasmoid/qml/PlanItem.qml:57
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Save Backup"
+#, kde-format
 msgid "Save Backup"
 msgstr "Zapisz kopię zapasową"
 
 #: plasmoid/qml/PlanItem.qml:65
-#, fuzzy, kde-format
-#| msgid "Prune old backups"
+#, kde-format
 msgid "Prune Old Backups"
 msgstr "Uprzątnij stare kopie zapasowe"
 
 #: plasmoid/qml/PlanItem.qml:73
 #, kde-format
 msgid "View Log"
-msgstr ""
+msgstr "Przejrzyj dziennik"
 
 #: purger/main.cpp:23
 #, kde-kuit-format
