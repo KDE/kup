@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kup\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-30 00:47+0000\n"
-"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"PO-Revision-Date: 2026-12-13 10:34+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -64,7 +64,8 @@ msgctxt "@info notification"
 msgid ""
 "Backup destination could not be initialised. See log file for more details."
 msgstr ""
-"Neizdevās inicializēt dublējuma mērķi. Sīkāka informācija ir žurnāla datnē."
+"Neizdevās inicializēt dublējuma galamērķi. Sīkāka informācija ir žurnāla "
+"datnē."
 
 #: daemon/bupjob.cpp:101
 #, kde-format
@@ -402,7 +403,7 @@ msgstr "Problēma"
 #, kde-kuit-format
 msgctxt "notification"
 msgid "You don't have write permission to backup destination."
-msgstr "Jums nav rakstīšanas atļaujas dublējuma mērķī."
+msgstr "Jums nav rakstīšanas atļaujas dublējuma galamērķī."
 
 #: daemon/planexecutor.cpp:288
 #, kde-kuit-format
@@ -527,7 +528,7 @@ msgstr "Jauna mape…"
 #, kde-kuit-format
 msgctxt "@info message bar appearing on top"
 msgid "No destination was selected, please select one."
-msgstr "Nav izvēlēts mērķis. Lūdzu, izvēlieties to."
+msgstr "Nav izvēlēts galamērķis. Lūdzu, izvēlieties to."
 
 #: filedigger/restoredialog.cpp:259
 #, kde-kuit-format
@@ -542,8 +543,8 @@ msgid ""
 "The destination does not have enough space available. Please choose a "
 "different destination or free some space."
 msgstr ""
-"Mērķī nav pietiekami daudz brīvas vietas. Lūdzu, izvēlieties citu mērķi vai "
-"atbrīvojiet vietu."
+"Galamērķī nav pietiekami daudz brīvas vietas. Lūdzu, izvēlieties citu "
+"galamērķi vai atbrīvojiet vietu."
 
 #: filedigger/restoredialog.cpp:286
 #, kde-kuit-format
@@ -701,7 +702,7 @@ msgstr "Atjaunošana veiksmīgi pabeigta!"
 #: filedigger/restoredialog.ui:419
 #, kde-format
 msgid "Open Destination"
-msgstr "Atvērt mērķi"
+msgstr "Atvērt galamērķi"
 
 #. i18n: ectx: property (text), widget (QPushButton, mCloseButton)
 #: filedigger/restoredialog.ui:477
@@ -870,9 +871,10 @@ msgid ""
 ">This can prevent data loss due to a broken disk, but not due to files being "
 "accidentally deleted or changed."
 msgstr ""
-"Padarīt mērķa mapi identisku avota mapei. No avota mapes izdzēstās datnes "
-"tiks izdzēstas arī no dublējuma mapes.<nl/><nl/>Tas var novērst datu zudumu "
-"bojāta diska dēļ, bet ne tad, ja datnes ir nejauši izdzēstas vai mainītas."
+"Padarīt galamērķa mapi identisku avota mapei. No avota mapes izdzēstās "
+"datnes tiks izdzēstas arī no dublējuma mapes.<nl/><nl/>Tas var novērst datu "
+"zudumu bojāta diska dēļ, bet ne tad, ja datnes ir nejauši izdzēstas vai "
+"mainītas."
 
 #: kcm/backupplanwidget.cpp:558
 #, kde-kuit-format
@@ -956,7 +958,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Destination Path for Backup:"
-msgstr "Dublējuma mērķa ceļš:"
+msgstr "Dublējuma galamērķa ceļš:"
 
 #: kcm/backupplanwidget.cpp:660
 #, kde-kuit-format
@@ -990,7 +992,7 @@ msgstr "Ja norādītā mape nepastāv, tā tiks izveidota."
 #, kde-kuit-format
 msgctxt "@label:textbox"
 msgid "Folder on Destination Drive:"
-msgstr "Mape mērķa diskā:"
+msgstr "Mape galamērķa diskā:"
 
 #: kcm/backupplanwidget.cpp:704
 #, kde-kuit-format
@@ -1002,13 +1004,13 @@ msgstr "Atvērt dialoglodziņu mapes izvēlei"
 #, kde-kuit-format
 msgctxt "@title"
 msgid "Destination"
-msgstr "Mērķis"
+msgstr "Galamērķis"
 
 #: kcm/backupplanwidget.cpp:735
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Select the backup destination"
-msgstr "Izvēlieties dublējuma mērķi"
+msgstr "Izvēlieties dublējuma galamērķi"
 
 #: kcm/backupplanwidget.cpp:753
 #, kde-kuit-format
@@ -1045,7 +1047,7 @@ msgid ""
 "New backup will be triggered when backup destination becomes available and "
 "more than the configured interval has passed since the last backup was saved."
 msgstr ""
-"Jauns dublējums tiks sākts, kad dublējuma mērķis kļūs pieejams un kopš "
+"Jauns dublējums tiks sākts, kad dublējuma galamērķis kļūs pieejams un kopš "
 "pēdējā dublējuma saglabāšanas būs pagājis vairāk laika nekā konfigurētais "
 "intervāls."
 
@@ -1081,7 +1083,7 @@ msgid ""
 "you have been using your computer actively for more than the configured time "
 "limit since the last backup was saved."
 msgstr ""
-"Jauns dublējums tiks sākts, kad dublējuma mērķis kļūs pieejams un kopš "
+"Jauns dublējums tiks sākts, kad dublējuma galamērķis kļūs pieejams un kopš "
 "pēdējā dublējuma saglabāšanas datora aktīvās lietošanas laiks būs "
 "pārsniedzis konfigurēto laika ierobežojumu."
 
@@ -1466,7 +1468,7 @@ msgstr ""
 msgctxt "@info %1 is the name of the backup plan"
 msgid ""
 "%1 does not have a destination!<nl/>No backups will be saved by this plan."
-msgstr "Plānam „%1“ nav mērķa!<nl/>Šis plāns nesaglabās nevienu dublējumu."
+msgstr "Plānam „%1“ nav galamērķa!<nl/>Šis plāns nesaglabās nevienu dublējumu."
 
 #: kcm/kupkcm.cpp:172 kcm/kupkcm.cpp:183
 #, kde-kuit-format
@@ -1558,13 +1560,13 @@ msgstr "Nav konfigurēts neviens plāns"
 #, kde-format
 msgctxt "status in tooltip"
 msgid "Backup destination available"
-msgstr "Dublējuma mērķis ir pieejams"
+msgstr "Dublējuma galamērķis ir pieejams"
 
 #: plasmoid/qml/main.qml:67
 #, kde-format
 msgctxt "status in tooltip"
 msgid "Backup destination not available"
-msgstr "Dublējuma mērķis nav pieejams"
+msgstr "Dublējuma galamērķis nav pieejams"
 
 #: plasmoid/qml/main.qml:74
 #, kde-format
